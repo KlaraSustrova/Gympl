@@ -15,3 +15,4 @@ Klára (učitelka) chce, aby se nové materiály připravené v projektu rovnou 
    Typ je `Prezentace`, `Pracovní list` nebo `Aktivita`. Nové téma vlož na správné místo podle čísla.
 6. Spusť `python3 tools/build.py` (přegeneruje `index.html`), commitni a pushni do `main`.
 7. Stránky `sekunda.html` atd. jsou jen přesměrování na `index.html#<trida>`.
+8. build.py přidává k CSS/JS ?v=<čas>, aby prohlížeče nenačítaly starou verzi z cache.

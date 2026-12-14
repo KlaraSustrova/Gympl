@@ -1,5 +1,5 @@
 """Vygeneruje index.html z tools/materialy.json. Spuštění: python3 tools/build.py"""
-import os, html, json
+import os, html, json, time
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT=ROOT
 PREZ='Prezentace'; PL='Pracovní list'; AKT='Aktivita'
@@ -19,6 +19,7 @@ ART={
 'kvarta':'''<svg viewBox="0 0 200 200" class="art"><g fill="none" stroke="currentColor" stroke-width="1.2"><polygon points="100,40 152,70 152,130 100,160 48,130 48,70"/><circle cx="100" cy="100" r="34" stroke-dasharray="3 4"/><line x1="100" y1="40" x2="100" y2="12"/><line x1="152" y1="70" x2="176" y2="56"/><line x1="152" y1="130" x2="176" y2="144"/><line x1="100" y1="160" x2="100" y2="188"/><line x1="48" y1="130" x2="24" y2="144"/><line x1="48" y1="70" x2="24" y2="56"/></g></svg>''',
 'kvinta':'''<svg viewBox="0 0 200 200" class="art"><g fill="none" stroke="currentColor" stroke-width="1"><ellipse cx="100" cy="100" rx="80" ry="28"/><ellipse cx="100" cy="100" rx="80" ry="28" transform="rotate(60 100 100)"/><ellipse cx="100" cy="100" rx="80" ry="28" transform="rotate(120 100 100)"/></g><circle cx="100" cy="100" r="9" fill="currentColor"/><circle cx="180" cy="100" r="4" fill="currentColor"/><circle cx="60" cy="31" r="4" fill="currentColor"/><circle cx="60" cy="169" r="4" fill="currentColor"/></svg>''',
 }
+V=time.strftime('%Y%m%d%H%M')
 secs=[];nav=[]
 for k,(slug,name,desc,topics) in enumerate(C,1):
     tl=[];cnt=0
@@ -43,7 +44,7 @@ doc=f'''<!DOCTYPE html>
 <meta name="description" content="Prezentace a pracovní listy z chemie pro sekundu, tercii, kvartu a kvintu.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v={V}">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚗️</text></svg>"></head>
 <body>
 <nav class="topbar" id="topbar"><a class="brand" href="#top">Chemie</a><div class="links">{"".join(nav)}</div></nav>
@@ -60,7 +61,7 @@ doc=f'''<!DOCTYPE html>
 <blockquote class="quote wrap"><p>„Nic v životě není třeba se bát, je to jen třeba pochopit.“</p><cite>Marie Curie-Skłodowská</cite></blockquote>
 {"".join(secs)}
 <footer class="wrap"><span>Chemie · výukové materiály</span><a href="#top">Nahoru ↑</a></footer>
-<script src="particles.js"></script>
+<script src="particles.js?v={V}"></script>
 </body></html>
 '''
 open(f'{OUT}/index.html','w',encoding='utf-8').write(doc)
