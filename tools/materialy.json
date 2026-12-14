@@ -1,0 +1,351 @@
+[
+ {
+  "slug": "sekunda",
+  "nazev": "Sekunda",
+  "popis": "Úvod do chemie, směsi, voda a vzduch",
+  "temata": [
+   {
+    "cislo": "2",
+    "nazev": "Chemie jako přírodní věda",
+    "materialy": [
+     {
+      "typ": "Pracovní list",
+      "nazev": "Úvod do chemie – pracovní list",
+      "soubor": "2-chemie-jako-prirodni-veda-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "3",
+    "nazev": "Složení a třídění směsí",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Složení a třídění směsí",
+      "soubor": "3-slozeni-a-trideni-smesi.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Směsi a jejich oddělování – doplňovací list",
+      "soubor": "3-smesi-a-oddelovani-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "4",
+    "nazev": "Voda a vzduch",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Voda a vzduch",
+      "soubor": "4-voda-a-vzduch.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Voda a vzduch – pracovní list",
+      "soubor": "4-voda-a-vzduch-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "+",
+    "nazev": "Doplňkové materiály",
+    "materialy": [
+     {
+      "typ": "Pracovní list",
+      "nazev": "Klimatická změna – pracovní list",
+      "soubor": "klimaticka-zmena-pl.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "tercie",
+  "nazev": "Tercie",
+  "popis": "Názvosloví, chemické reakce, látkové množství",
+  "temata": [
+   {
+    "cislo": "2",
+    "nazev": "Opakování ze sekundy",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Opakování – tercie",
+      "soubor": "2-opakovani.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Opakování – doplňovací zápis",
+      "soubor": "2-opakovani-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "3",
+    "nazev": "Oxidační čísla a názvosloví dvouprvkových sloučenin",
+    "materialy": [
+     {
+      "typ": "Pracovní list",
+      "nazev": "Oxidační čísla",
+      "soubor": "3-oxidacni-cisla-pl.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Názvosloví dvouprvkových sloučenin",
+      "soubor": "3-nazvoslovi-pl.pdf"
+     },
+     {
+      "typ": "Aktivita",
+      "nazev": "Pexeso – názvosloví",
+      "soubor": "3-pexeso.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "4",
+    "nazev": "Chemické reakce a rovnice",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Chemické reakce a rovnice",
+      "soubor": "4-chemicke-reakce-a-rovnice.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Zápis – chemické reakce a rovnice",
+      "soubor": "4-zapis-reakce-a-rovnice-pl.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Vyčíslování rovnic – procvičování",
+      "soubor": "4-vycislovani-rovnic-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "5",
+    "nazev": "Látkové množství a molární hmotnost",
+    "materialy": [
+     {
+      "typ": "Pracovní list",
+      "nazev": "Látkové množství, molární hmotnost a rovnice",
+      "soubor": "5-latkove-mnozstvi-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "+",
+    "nazev": "Doplňkové materiály",
+    "materialy": [
+     {
+      "typ": "Pracovní list",
+      "nazev": "Nekovy – pracovní list",
+      "soubor": "nekovy-pl.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "kvarta",
+  "nazev": "Kvarta",
+  "popis": "Organická chemie – uhlovodíky a jejich deriváty",
+  "temata": [
+   {
+    "cislo": "2",
+    "nazev": "Úvod do organické chemie",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Organická chemie",
+      "soubor": "2-organicka-chemie.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Úvod do organické chemie – pracovní list",
+      "soubor": "2-uvod-do-organicke-chemie-pl.pdf"
+     },
+     {
+      "typ": "Aktivita",
+      "nazev": "Struktury organických látek",
+      "soubor": "2-aktivita-struktury.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "4",
+    "nazev": "Alkany",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Alkany",
+      "soubor": "4-alkany.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Alkany – pracovní list",
+      "soubor": "4-alkany-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "5",
+    "nazev": "Alkeny, alkadieny a alkyny",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Alkeny, alkadieny a alkyny",
+      "soubor": "5-alkeny-alkadieny-alkyny.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Alkeny, alkadieny, alkyny – pracovní list",
+      "soubor": "5-alkeny-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "6",
+    "nazev": "Areny a deriváty uhlovodíků",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Areny a deriváty uhlovodíků",
+      "soubor": "6-areny-a-derivaty.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Areny a deriváty – pracovní list",
+      "soubor": "6-areny-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "+",
+    "nazev": "Doplňkové materiály",
+    "materialy": [
+     {
+      "typ": "Pracovní list",
+      "nazev": "Alkany a cykloalkany – procvičování",
+      "soubor": "alkany-cykloalkany-pl.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "kvinta",
+  "nazev": "Kvinta",
+  "popis": "Obecná chemie – atom, PSP, vazba, reakce",
+  "temata": [
+   {
+    "cislo": "3",
+    "nazev": "Vývoj modelu atomu",
+    "materialy": [
+     {
+      "typ": "Pracovní list",
+      "nazev": "Vývoj modelu atomu",
+      "soubor": "3-vyvoj-modelu-atomu-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "4",
+    "nazev": "Elektronový obal a elektronová konfigurace",
+    "materialy": [
+     {
+      "typ": "Pracovní list",
+      "nazev": "Elektronový obal a konfigurace",
+      "soubor": "4-elektronovy-obal-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "5–6",
+    "nazev": "Periodická soustava prvků",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Periodická soustava prvků",
+      "soubor": "6-periodicka-soustava-prvku.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Periodická soustava – doplňovací list",
+      "soubor": "5-periodicka-soustava-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "7",
+    "nazev": "Radioaktivita",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Radioaktivita",
+      "soubor": "7-radioaktivita.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Radioaktivita – pracovní list a zápis",
+      "soubor": "7-radioaktivita-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "8",
+    "nazev": "Chemická vazba",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Chemická vazba",
+      "soubor": "8-chemicka-vazba.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Chemická vazba – pracovní list",
+      "soubor": "8-chemicka-vazba-pl.pdf"
+     },
+     {
+      "typ": "Aktivita",
+      "nazev": "Chemická vazba – skupinová práce",
+      "soubor": "8-skupinova-prace.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "9",
+    "nazev": "Struktura molekul a krystalů",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Struktura molekul a krystalů",
+      "soubor": "9-struktura-molekul-a-krystalu.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Struktura molekul a krystalů – pracovní list",
+      "soubor": "9-struktura-pl.pdf"
+     }
+    ]
+   },
+   {
+    "cislo": "10",
+    "nazev": "Chemické reakce a rovnice",
+    "materialy": [
+     {
+      "typ": "Prezentace",
+      "nazev": "Chemické reakce a rovnice",
+      "soubor": "10-chemicke-reakce-a-rovnice.pdf"
+     },
+     {
+      "typ": "Pracovní list",
+      "nazev": "Chemické reakce a rovnice – pracovní list",
+      "soubor": "10-chemicke-reakce-pl.pdf"
+     }
+    ]
+   }
+  ]
+ }
+]
